@@ -1,6 +1,6 @@
 # DGMark
 
-Core implementation of DGMark for ownership verification of dynamic graph link prediction models. DGMark constructs temporal carriers from graph histories, embeds binary signatures through paired prediction responses, and verifies ownership using black-box prediction scores.
+Core implementation of DGMark: Backdoor-Free and Multi-Bit Black-Box Watermarking for Dynamic Graph Link Prediction. DGMark constructs temporal carriers from graph histories, embeds binary signatures through paired prediction responses, and verifies ownership using black-box prediction scores.
 
 This repository provides the method-level implementation, not the complete experimental training framework. No third-party graph model implementations, datasets, checkpoints, experimental keys, or recorded results are bundled.
 

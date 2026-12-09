@@ -1,7 +1,5 @@
 # DGMark
 
-# DGMark
-
 Core implementation of **DGMark: Backdoor-Free and Multi-Bit Black-Box Watermarking for Dynamic Graph Link Prediction**.
 
 DGMark constructs temporal carriers from natural dynamic graph histories, embeds binary signatures through paired temporal responses, and verifies model ownership using black-box prediction scores.
